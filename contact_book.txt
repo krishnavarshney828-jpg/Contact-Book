@@ -1,1 +1,1 @@
-[{'Name': 'Krishna Varshney', 'Phone': '9058596538', 'Email ID': 'krishnavarshney828@gmail.com'}, {'Name': 'Deepanshu (Room mate)', 'Phone': '9990669134', 'Email ID': 'idk'}]
+[{'Name': 'Deepanshu (Room mate)', 'Phone': '9990669134', 'Email ID': 'idk'}]
